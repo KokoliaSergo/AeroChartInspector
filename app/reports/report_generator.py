@@ -127,7 +127,7 @@ class ReportGenerator:
             story.append(summary_table)
             story.append(Spacer(1, 15))
 
-            # 4. Recorded error(s) and note(s) log section
+            # 4. Recorded error(s) and note(s) log section *
             errors_only = [e for e in errors_list if not e.id.startswith("NT-")]
             notes_only = [e for e in errors_list if e.id.startswith("NT-")]
 
